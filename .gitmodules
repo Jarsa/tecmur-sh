@@ -112,8 +112,8 @@
 	branch = 19.0
 [submodule "tecmur"]
 	path = tecmur
-	url = git@git.vauxoo.com:Jarsa/tecmur.git
-	branch = 19.0
+	url = git@git.vauxoo.com:jarsa-dev/tecmur.git
+	branch = 19.0-ci-control-carlosrve
 [submodule "l10n-mx-edi-advance"]
 	path = l10n-mx-edi-advance
 	url = git@git.vauxoo.com:jarsa/l10n-mx-edi-advance.git
